@@ -1,0 +1,51 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 960px;
+  margin: 20px auto;
+}
+
+.toolbar {
+  margin-bottom: 25px;
+}
+
+.toolbar-btn {
+  padding: 8px 15px;
+  margin-right: 6px;
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.toolbar-btn:hover {
+  background: #f2f2f2;
+}
+
+.toolbar-btn.active {
+  background: #000;
+  color: #fff;
+}
+
+.projects {
+  column-count: 3;
+  column-gap: 15px;
+}
+
+.project-card {
+  break-inside: avoid;
+  margin-bottom: 15px;
+}
+
+.project-card img {
+  width: 100%;
+  display: block;
+}
